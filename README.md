@@ -80,7 +80,7 @@ For a first exercise, try [replaying a solution-shaped request](examples/replay-
 
 The lifecycle design proposes gate skills, reusable discipline skills, guided and practitioner modes, and adapters for delivery tools such as Spec Kit, BMAD, SPARC and Matt Pocock's skills. None is implemented here.
 
-Before presenting these templates as the complete method, we need the method owner's definitions of the Spine's "three-way split", the Ladder's "significant line", and the Check's "four traps". The relevant templates flag those gaps. They cannot yet provide the full gate checks or escalation test.
+Before presenting these templates as the complete method, we need the method owner's definitions of the Spine's "three-way split" and the Ladder's "significant line". The relevant templates flag those gaps. The Check's "four traps" are now defined in the Check template. They cannot yet provide the full gate checks or escalation test.
 
 ## Licence and influences
 

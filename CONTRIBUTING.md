@@ -29,6 +29,6 @@ Before giving case material to an AI service, check that you have permission to 
 
 The case templates are not an installed agent package. Do not document planned slash commands as available features.
 
-Definitions for the three-way split, significant line and four traps need confirmation by the method owner. Suggestions are welcome, but must be labelled as proposals.
+Definitions for the three-way split and significant line need confirmation by the method owner. Suggestions are welcome, but must be labelled as proposals.
 
 No third-party skills are bundled. Reuse requires checking the source licence and preserving any required notices.
